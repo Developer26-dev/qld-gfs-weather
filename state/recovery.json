@@ -112,6 +112,14 @@
       "advanced": true,
       "verified": true,
       "verificationAt": "2026-12-05T01:31:03Z"
+    },
+    {
+      "job": "47505819566",
+      "slot": "2026-12-05T04:40:00Z",
+      "startedAt": "2026-12-05T09:45:03Z",
+      "status": "reserved",
+      "action": "acquire",
+      "publicationReserved": false
     }
   ],
   "pending": null,
