@@ -145,13 +145,33 @@
       "job": "50106724842",
       "slot": "2026-12-17T16:40:00Z",
       "startedAt": "2026-12-17T16:53:58Z",
-      "status": "reserved",
+      "status": "published",
       "action": "acquire",
-      "publicationReserved": false,
+      "publicationReserved": true,
       "modelRun": "2026-12-17T12:00:00Z",
-      "modelReservedAt": "2026-12-17T16:54:20Z"
+      "modelReservedAt": "2026-12-17T16:54:20Z",
+      "finishedAt": "2026-12-17T17:04:57Z",
+      "result": {
+        "status": "published",
+        "runAt": "2026-12-17T12:00:00Z",
+        "frames": 61,
+        "firstValid": "2026-12-17T18:00:00Z",
+        "lastValid": "2026-12-24T15:00:00Z",
+        "jsonBytes": 87031,
+        "sha256": "4e0d82f1629e81d410027d7cd3c0464cddbf7f9016a2bddb607a503deaf0bf8f",
+        "processCpuSeconds": 0.552,
+        "requestCount": 62,
+        "downloadBytes": 326440,
+        "wallSeconds": 637.87,
+        "attemptCpuSeconds": 0.57
+      },
+      "advanced": true
     }
   ],
-  "pending": null,
+  "pending": {
+    "fingerprint": "703858cd988bd24acb9d9a751a429723e35f83d983cb8c7be18f163aa234ef6f",
+    "expiresAt": "2026-12-18T06:00:00Z",
+    "job": "50106724842"
+  },
   "bootstrapped": true
 }
