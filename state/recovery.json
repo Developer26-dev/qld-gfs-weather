@@ -203,7 +203,9 @@
       "startedAt": "2026-12-19T14:36:18Z",
       "status": "reserved",
       "action": "acquire",
-      "publicationReserved": false
+      "publicationReserved": false,
+      "modelRun": "2026-12-19T06:00:00Z",
+      "modelReservedAt": "2026-12-19T14:36:51Z"
     }
   ],
   "pending": null,
