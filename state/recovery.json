@@ -224,6 +224,14 @@
       "advanced": true,
       "verified": true,
       "verificationAt": "2026-12-20T01:35:40Z"
+    },
+    {
+      "job": "50594259979",
+      "slot": "2026-12-20T04:40:00Z",
+      "startedAt": "2026-12-20T07:02:52Z",
+      "status": "reserved",
+      "action": "acquire",
+      "publicationReserved": false
     }
   ],
   "pending": null,
