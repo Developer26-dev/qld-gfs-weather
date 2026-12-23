@@ -168,6 +168,14 @@
       "advanced": true,
       "verified": true,
       "verificationAt": "2026-12-23T11:01:48Z"
+    },
+    {
+      "job": "51403360962",
+      "slot": "2026-12-23T16:40:00Z",
+      "startedAt": "2026-12-23T18:11:12Z",
+      "status": "reserved",
+      "action": "acquire",
+      "publicationReserved": false
     }
   ],
   "pending": null,
