@@ -2,62 +2,6 @@
   "schema": 1,
   "attempts": [
     {
-      "job": "51971053369",
-      "slot": "2026-12-26T10:40:00Z",
-      "startedAt": "2026-12-26T15:52:34Z",
-      "status": "published",
-      "action": "acquire",
-      "publicationReserved": true,
-      "modelRun": "2026-12-26T06:00:00Z",
-      "modelReservedAt": "2026-12-26T15:53:11Z",
-      "finishedAt": "2026-12-26T16:04:26Z",
-      "result": {
-        "status": "published",
-        "runAt": "2026-12-26T06:00:00Z",
-        "frames": 61,
-        "firstValid": "2026-12-26T18:00:00Z",
-        "lastValid": "2027-01-02T15:00:00Z",
-        "jsonBytes": 89301,
-        "sha256": "4d962b80e14d08f9907f741dc4150617a39b00f1d6b85d3effc83032dad66a4e",
-        "processCpuSeconds": 0.603,
-        "requestCount": 63,
-        "downloadBytes": 480858,
-        "wallSeconds": 688.25,
-        "attemptCpuSeconds": 0.625
-      },
-      "advanced": true,
-      "verified": true,
-      "verificationAt": "2026-12-26T16:04:58Z"
-    },
-    {
-      "job": "52003744133",
-      "slot": "2026-12-26T16:40:00Z",
-      "startedAt": "2026-12-26T20:24:14Z",
-      "status": "published",
-      "action": "acquire",
-      "publicationReserved": true,
-      "modelRun": "2026-12-26T12:00:00Z",
-      "modelReservedAt": "2026-12-26T20:24:46Z",
-      "finishedAt": "2026-12-26T20:35:07Z",
-      "result": {
-        "status": "published",
-        "runAt": "2026-12-26T12:00:00Z",
-        "frames": 60,
-        "firstValid": "2026-12-26T21:00:00Z",
-        "lastValid": "2027-01-02T18:00:00Z",
-        "jsonBytes": 88588,
-        "sha256": "07533da35f887444577c8236f7e240ad76b6ef6e9631d77d264a7ad76361e6d7",
-        "processCpuSeconds": 0.568,
-        "requestCount": 62,
-        "downloadBytes": 368387,
-        "wallSeconds": 631.62,
-        "attemptCpuSeconds": 0.588
-      },
-      "advanced": true,
-      "verified": true,
-      "verificationAt": "2026-12-26T20:35:40Z"
-    },
-    {
       "job": "52028338060",
       "slot": "2026-12-26T22:40:00Z",
       "startedAt": "2026-12-26T23:59:13Z",
@@ -224,6 +168,14 @@
       "advanced": true,
       "verified": true,
       "verificationAt": "2026-12-28T12:34:19Z"
+    },
+    {
+      "job": "52403585075",
+      "slot": "2026-12-28T22:40:00Z",
+      "startedAt": "2026-12-28T22:56:35Z",
+      "status": "reserved",
+      "action": "acquire",
+      "publicationReserved": false
     }
   ],
   "pending": null,
