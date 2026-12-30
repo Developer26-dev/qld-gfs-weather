@@ -165,13 +165,11 @@
         "wallSeconds": 629.97,
         "attemptCpuSeconds": 0.48
       },
-      "advanced": true
+      "advanced": true,
+      "verified": true,
+      "verificationAt": "2026-12-30T02:23:00Z"
     }
   ],
-  "pending": {
-    "fingerprint": "123bfb4608eccc8fcdd90da941a143d9cb780cb4d62ff3a029039ede9f1c3fda",
-    "expiresAt": "2026-12-30T12:00:00Z",
-    "job": "52660656422"
-  },
+  "pending": null,
   "bootstrapped": true
 }
