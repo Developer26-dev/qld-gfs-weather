@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "available": true,
-  "path": "runs/gfs-2026123100-9d9872ac0b0e0bf7.json",
-  "sha256": "9d9872ac0b0e0bf7508cda38ff6e0cf643813aaecb38d33eaf91638f767f08cd",
-  "bytes": 86442,
+  "path": "runs/gfs-2026123112-0209d6e19e324991.json",
+  "sha256": "0209d6e19e32499161d52919c91e43c78f2acc686806ccf4ead3158806b848f2",
+  "bytes": 86410,
   "validator": "qld-gfs-1",
   "model": "GFS 0.25\u00b0",
   "provider": "NOAA/NCEP",
-  "runAt": "2026-12-31T00:00:00Z",
-  "retrievedAt": "2026-12-31T07:26:58Z",
-  "expiresAt": "2026-12-31T18:00:00Z",
-  "firstValid": "2026-12-31T09:00:00Z",
-  "lastValid": "2027-01-07T06:00:00Z",
-  "frames": 61
+  "runAt": "2026-12-31T12:00:00Z",
+  "retrievedAt": "2026-12-31T22:20:36Z",
+  "expiresAt": "2027-01-01T06:00:00Z",
+  "firstValid": "2027-01-01T00:00:00Z",
+  "lastValid": "2027-01-07T21:00:00Z",
+  "frames": 60
 }
