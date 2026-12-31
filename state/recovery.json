@@ -173,13 +173,28 @@
       "job": "52992764723",
       "slot": "2026-12-31T10:40:00Z",
       "startedAt": "2026-12-31T15:42:18Z",
-      "status": "reserved",
+      "status": "failed",
       "action": "acquire",
-      "publicationReserved": false,
+      "publicationReserved": true,
       "modelRun": "2026-12-31T06:00:00Z",
-      "modelReservedAt": "2026-12-31T15:42:50Z"
+      "modelReservedAt": "2026-12-31T15:42:50Z",
+      "finishedAt": "2026-12-31T15:45:50Z",
+      "result": {
+        "status": "failed",
+        "reason": "NOAA HTTP 503; no immediate retries",
+        "lastGoodPreserved": true,
+        "requestCount": 19,
+        "downloadBytes": 396675,
+        "wallSeconds": 190.86,
+        "attemptCpuSeconds": 0.288
+      },
+      "advanced": false
     }
   ],
-  "pending": null,
+  "pending": {
+    "fingerprint": "e883dde01cf1510cab87fde3e3dbd0246792feeed895f1e7c43b417d5d8d5fd7",
+    "expiresAt": "2026-12-31T18:00:00Z",
+    "job": "52992764723"
+  },
   "bootstrapped": true
 }
