@@ -2,29 +2,6 @@
   "schema": 1,
   "attempts": [
     {
-      "job": "52992764723",
-      "slot": "2026-12-31T10:40:00Z",
-      "startedAt": "2026-12-31T15:42:18Z",
-      "status": "failed",
-      "action": "acquire",
-      "publicationReserved": true,
-      "modelRun": "2026-12-31T06:00:00Z",
-      "modelReservedAt": "2026-12-31T15:42:50Z",
-      "finishedAt": "2026-12-31T15:45:50Z",
-      "result": {
-        "status": "failed",
-        "reason": "NOAA HTTP 503; no immediate retries",
-        "lastGoodPreserved": true,
-        "requestCount": 19,
-        "downloadBytes": 396675,
-        "wallSeconds": 190.86,
-        "attemptCpuSeconds": 0.288
-      },
-      "advanced": false,
-      "verified": true,
-      "verificationAt": "2026-12-31T15:46:22Z"
-    },
-    {
       "job": "53046222804",
       "slot": "2026-12-31T16:40:00Z",
       "startedAt": "2026-12-31T22:09:35Z",
@@ -186,6 +163,14 @@
       "advanced": true,
       "verified": true,
       "verificationAt": "2027-01-02T08:39:34Z"
+    },
+    {
+      "job": "53319853143",
+      "slot": "2027-01-02T10:40:00Z",
+      "startedAt": "2027-01-02T15:47:49Z",
+      "status": "reserved",
+      "action": "acquire",
+      "publicationReserved": false
     }
   ],
   "pending": null,
